@@ -1,0 +1,19 @@
+import type { Metadata } from "next";
+import { ServicesListView } from "./view";
+
+export const metadata: Metadata = {
+  title: "خدماتنا في الدمام — نقل، شراء أثاث ومكيفات، تنظيف",
+  description:
+    "ست خدمات في الدمام: نقل منازل ٢٤ ساعة مع تركيب، شراء مكيفات وأثاث، تحميل وتنزيل، تركيب ستائر، وتنظيف منازل. 0572801871",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "خدماتنا في الدمام",
+    description:
+      "نقل منازل، شراء مكيفات وأثاث، تحميل وتنزيل، تركيب ستائر، وتنظيف منازل في الدمام.",
+    images: ["/images/hero-1.jpg"],
+  },
+};
+
+export default function ServicesPage() {
+  return <ServicesListView />;
+}
