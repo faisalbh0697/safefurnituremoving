@@ -25,6 +25,25 @@ export interface IntroCopy {
   };
 }
 
+export interface CoverageCity {
+  id: string;
+  name: string;
+  blurb: string;
+  href?: string;
+}
+
+export interface CoverageMapCopy {
+  kicker: string;
+  heading: string;
+  body: string;
+  mapLabel: string;
+  gulfLabel: string;
+  coverageHint: string;
+  callLabel: string;
+  whatsappLabel: string;
+  cities: CoverageCity[];
+}
+
 export interface LocationBandCopy {
   id: string;
   variant: "orange" | "white";
@@ -87,6 +106,7 @@ export interface Dictionary {
   servicesIntro: string;
   slides: HeroSlide[];
   intro: IntroCopy;
+  coverage: CoverageMapCopy;
   locations: LocationBandCopy[];
   cityCardsHeading: string;
   cityCards: CityServiceCard[];

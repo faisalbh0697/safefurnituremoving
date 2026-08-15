@@ -10,7 +10,7 @@ export function ContactView() {
 
   return (
     <>
-      <PageHero title={t.contact.heroTitle} image="/images/page-contact.png" />
+      <PageHero title={t.contact.heroTitle} image="/images/crew-truck-sofa.jpg" />
       <section className="mx-auto grid max-w-6xl gap-8 px-4 py-8 sm:px-6 sm:py-12 lg:grid-cols-2 lg:gap-10">
         <ContactForm />
         <aside className="space-y-5">

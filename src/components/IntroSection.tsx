@@ -6,9 +6,9 @@ import { useLocale } from "./LocaleProvider";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const COLLAGE = {
-  top: "/images/gallery-1.png",
-  bottom: "/images/hero-2.png",
-  tall: "/images/gallery-8.png",
+  top: "/images/crew-packing.jpg",
+  bottom: "/images/crew-fridge.jpg",
+  tall: "/images/crew-stairs.jpg",
 } as const;
 
 export function IntroSection() {

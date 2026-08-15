@@ -1,15 +1,15 @@
 import Image from "next/image";
 
 const GALLERY = [
-  { src: "/images/gallery-1.jpeg", alt: "دينا نقل محملة بالعفش" },
-  { src: "/images/gallery-1.png", alt: "شاحنة نقل أمام موقع العمل" },
-  { src: "/images/hero-2.png", alt: "عمال يحمّلون الكراتين إلى الشاحنة" },
-  { src: "/images/gallery-3.jpg", alt: "فريق نقل مع كراتين ودينا" },
-  { src: "/images/gallery-3.png", alt: "عمالة نقل محترفة" },
-  { src: "/images/packing-home.jpg", alt: "تغليف وتحميل كراتين المنزل" },
-  { src: "/images/gallery-8.png", alt: "تفريغ العفش من الشاحنة" },
-  { src: "/images/packing-fragile.png", alt: "كراتين مرتبة داخل الشاحنة" },
-  { src: "/images/gallery-11.png", alt: "تحميل أثاث منزلي" },
+  { src: "/images/crew-van-sofa.jpg", alt: "فريق نقل يحمّل كنبة إلى الشاحنة" },
+  { src: "/images/crew-truck-sofa.jpg", alt: "تحميل كنبة إلى شاحنة النقل" },
+  { src: "/images/crew-wrapped-living.jpg", alt: "تغليف الأثاث ونقله داخل المنزل" },
+  { src: "/images/crew-stairs.jpg", alt: "نقل أثاث مغلف عبر السلالم" },
+  { src: "/images/crew-fridge.jpg", alt: "نقل ثلاجة بعربة يدوية" },
+  { src: "/images/crew-packing.jpg", alt: "تغليف الأثاث بالبطانيات والبلاستيك" },
+  { src: "/images/crew-sofa-room.webp", alt: "نقل كنبة داخل المنزل" },
+  { src: "/images/crew-wrapped-lift.jpg", alt: "رفع أثاث مغلف بعناية" },
+  { src: "/images/crew-truck-load.jpg", alt: "تحميل أثاث مغلف إلى الشاحنة" },
 ] as const;
 
 export function Gallery() {

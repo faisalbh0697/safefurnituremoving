@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "خدماتنا في الدمام",
     description:
       "نقل منازل، شراء مكيفات وأثاث، تحميل وتنزيل، تركيب ستائر، وتنظيف منازل في الدمام.",
-    images: ["/images/hero-1.jpg"],
+    images: ["/images/crew-van-sofa.jpg"],
   },
 };
 

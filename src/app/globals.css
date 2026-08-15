@@ -39,3 +39,9 @@ img[data-nimg="fill"] {
   background: #f56901;
   color: #ffffff;
 }
+
+@keyframes coverage-dash {
+  to {
+    stroke-dashoffset: -180;
+  }
+}

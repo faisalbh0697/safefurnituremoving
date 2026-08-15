@@ -9,7 +9,7 @@ export function ServicesListView() {
 
   return (
     <>
-      <PageHero title={t.servicesHeading} image="/images/hero-2.png" />
+      <PageHero title={t.servicesHeading} image="/images/crew-truck-sofa.jpg" />
       <ServicesSerial hideHeader />
     </>
   );

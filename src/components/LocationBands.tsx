@@ -26,7 +26,7 @@ function OrangeLocation({ location }: { location: LocationBandCopy }) {
   const headingId = `location-${location.id}`;
 
   return (
-    <section className="bg-brand py-10 sm:py-16" aria-labelledby={headingId} id={location.id}>
+    <section className="border-b-4 border-navy bg-brand py-10 sm:py-16" aria-labelledby={headingId} id={location.id}>
       <div className="mx-auto grid max-w-6xl items-center gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12">
         <div className="min-w-0 text-white">
           <h2 id={headingId} className="text-xl font-extrabold leading-snug sm:text-3xl">

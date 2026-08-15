@@ -15,7 +15,7 @@ export function JsonLd() {
       addressRegion: "Eastern Province",
       addressCountry: "SA",
     },
-    areaServed: ["Dammam", "Khobar", "Qatif"],
+    areaServed: ["Ras Tanura", "Safwa", "Qatif", "Dammam", "Dhahran", "Khobar"],
     image: `${SITE.url}/images/logo.png`,
     openingHours: "Mo-Su 00:00-23:59",
     hasOfferCatalog: {

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | الدمام – 0572801871",
   },
   description:
-    "خدمات منزلية في الدمام والخبر والقطيف: نقل منازل ٢٤ ساعة مع تركيب، شراء مكيفات وأثاث، تحميل وتنزيل، تركيب ستائر، وتنظيف منازل.",
+    "خدمات منزلية في الدمام والخبر والظهران والقطيف ورأس تنورة: نقل منازل ٢٤ ساعة مع تركيب، شراء مكيفات وأثاث، تحميل وتنزيل، تركيب ستائر، وتنظيف منازل.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -41,13 +41,13 @@ export const metadata: Metadata = {
     title: "نقل عفش وخدمات منزلية — الدمام",
     description:
       "نقل منازل مع تركيب على مدار الساعة، شراء مكيفات وأثاث، تنظيف وتركيب ستائر في الدمام.",
-    images: [{ url: "/images/hero-1.jpg", width: 1200, height: 630, alt: "نقل عفش الدمام" }],
+    images: [{ url: "/images/crew-van-sofa.jpg", width: 1200, height: 630, alt: "نقل عفش الدمام" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "نقل عفش الدمام ٢٤ ساعة – 0572801871",
     description: "نقل، شراء مكيفات وأثاث، تحميل، ستائر، وتنظيف منازل في الدمام.",
-    images: ["/images/hero-1.jpg"],
+    images: ["/images/crew-van-sofa.jpg"],
   },
 };
 
