@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { FloatingActions } from "@/components/FloatingActions";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { JsonLd } from "@/components/JsonLd";
 import { LocaleProvider } from "@/components/LocaleProvider";
 import { SITE } from "@/lib/site";
@@ -65,6 +66,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
+          <LanguageSwitcher />
           <FloatingActions />
         </LocaleProvider>
       </body>

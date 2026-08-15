@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SITE } from "@/lib/site";
-import { LanguageSwitcher } from "./LanguageSwitcher";
 import { useLocale } from "./LocaleProvider";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
@@ -89,17 +88,14 @@ export function Footer() {
 
       <div className="bg-brand text-white">
         <div className="mx-auto flex max-w-7xl flex-col items-center gap-3 px-4 py-4 pe-16 sm:flex-row sm:justify-between sm:px-6 pb-[max(1rem,env(safe-area-inset-bottom))]">
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <LanguageSwitcher variant="inline" />
-            <a
-              href={SITE.developerWhatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-white/95 hover:underline"
-            >
-              Developed By {SITE.developer}
-            </a>
-          </div>
+          <a
+            href={SITE.developerWhatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-white/95 hover:underline"
+          >
+            Developed By {SITE.developer}
+          </a>
           <p dir="ltr" className="text-center text-sm text-white/95">
             {t.footerCopyright}
           </p>
