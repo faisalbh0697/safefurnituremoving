@@ -1,7 +1,6 @@
 "use client";
 
 import { CityCards } from "./CityCards";
-import { CoverageMap } from "./CoverageMap";
 import { Gallery } from "./Gallery";
 import { HeroSlider } from "./HeroSlider";
 import { IntroSection } from "./IntroSection";
@@ -14,7 +13,6 @@ export function HomeView() {
     <>
       <HeroSlider />
       <IntroSection />
-      <CoverageMap />
       <LocationBands />
       <CityCards />
       <ServiceCards />

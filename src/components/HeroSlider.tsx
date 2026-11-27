@@ -17,6 +17,7 @@ export function HeroSlider() {
   }, [t.slides.length]);
 
   const slide = t.slides[index];
+  const isBanner = Boolean(slide.isBanner);
 
   return (
     <section className="relative isolate overflow-hidden bg-navy" aria-roledescription="carousel">
@@ -34,18 +35,24 @@ export function HeroSlider() {
             }`}
           />
         ))}
-        <div className="absolute inset-0 bg-black/40" />
+        {!isBanner && <div className="absolute inset-0 bg-black/40" />}
 
-        <div className="absolute inset-0 flex items-end justify-center px-4 pb-16 pt-10 sm:items-center sm:px-6 sm:pb-10 sm:pt-0">
-          <div className="w-full max-w-5xl text-center text-white">
-            <h1 className="text-[1.35rem] font-extrabold leading-snug sm:text-4xl">
-              {slide.title}
-            </h1>
-            <p className="mx-auto mt-2.5 max-w-3xl text-[13px] leading-6 text-white/95 sm:mt-3 sm:text-lg sm:leading-7">
-              {slide.description}
-            </p>
+        {!isBanner && (
+          <div className="absolute inset-0 flex items-end justify-center px-4 pb-16 pt-10 sm:items-center sm:px-6 sm:pb-10 sm:pt-0">
+            <div className="w-full max-w-5xl text-center text-white">
+              <h1 className="text-[1.35rem] font-extrabold leading-snug sm:text-4xl">
+                {slide.title}
+              </h1>
+              <p className="mx-auto mt-2.5 max-w-3xl text-[13px] leading-6 text-white/95 sm:mt-3 sm:text-lg sm:leading-7">
+                {slide.description}
+              </p>
+            </div>
           </div>
-        </div>
+        )}
+
+        {isBanner && (
+          <h1 className="sr-only">{slide.title}</h1>
+        )}
 
         <div className="absolute bottom-3 left-1/2 z-10 flex -translate-x-1/2 gap-1 sm:bottom-8 sm:gap-2">
           {t.slides.map((item, i) => (

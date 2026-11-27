@@ -17,10 +17,11 @@ export const en: Dictionary = {
     "Six core services across Dammam, Khobar, and Qatif: 24-hour house moving with fittings, buying AC and furniture, loading and unloading, curtain fitting, and house cleaning.",
   slides: [
     {
-      title: "House moving & fittings — Dammam 24 hours",
+      title: "House shifting services",
       description:
-        "Skilled craftsmen move your belongings from one home to another and refit every piece at the new address — any time of day.",
-      image: "/images/crew-van-sofa.jpg",
+        "Dismantling, packing, moving, and installation — wide coverage, insured, professional.",
+      image: "/images/hero-banner.jpeg",
+      isBanner: true,
     },
     {
       title: "We buy AC units and used furniture",
@@ -214,7 +215,7 @@ export const en: Dictionary = {
       image: "/images/crew-van-sofa.jpg",
       seoTitle: "24-hour house moving and fittings in Dammam",
       seoDescription:
-        "House moving in Dammam 24 hours a day: dismantle, transport, and refit furniture and fittings from one home to another. Call 0572801871",
+        "House moving in Dammam 24 hours a day: dismantle, transport, and refit furniture and fittings from one home to another. Call +966 56 729 2095",
     },
     {
       slug: "ac-purchase",
@@ -227,7 +228,7 @@ export const en: Dictionary = {
       image: "/images/crew-fridge.jpg",
       seoTitle: "We buy used and new AC units in Dammam",
       seoDescription:
-        "Sell new or used air conditioners in Dammam, Khobar, and Qatif. On-site price, dismantling, and pickup. Call 0572801871",
+        "Sell new or used air conditioners in Dammam, Khobar, and Qatif. On-site price, dismantling, and pickup. Call +966 56 729 2095",
     },
     {
       slug: "furniture-purchase",
@@ -240,7 +241,7 @@ export const en: Dictionary = {
       image: "/images/crew-wrapped-living.jpg",
       seoTitle: "We buy used furniture and wardrobes in Dammam",
       seoDescription:
-        "Buy used furniture in Dammam: wardrobes, cabinets, bedroom sets, and household goods at fair prices with same-day loading. 0572801871",
+        "Buy used furniture in Dammam: wardrobes, cabinets, bedroom sets, and household goods at fair prices with same-day loading. +966 56 729 2095",
     },
     {
       slug: "load-unload",
@@ -253,7 +254,7 @@ export const en: Dictionary = {
       image: "/images/crew-truck-load.jpg",
       seoTitle: "Loading and unloading services in Dammam",
       seoDescription:
-        "Loading and unloading in Dammam for any vehicle: Dina, pickup, or truck, with trained labor and clear prices. 0572801871",
+        "Loading and unloading in Dammam for any vehicle: Dina, pickup, or truck, with trained labor and clear prices. +966 56 729 2095",
     },
     {
       slug: "curtain-fitting",
@@ -266,7 +267,7 @@ export const en: Dictionary = {
       image: "/images/crew-sofa-room.webp",
       seoTitle: "Curtain fitting in Dammam",
       seoDescription:
-        "Professional curtain and rod installation in Dammam and Khobar: accurate measuring and secure fitting. Book on 0572801871",
+        "Professional curtain and rod installation in Dammam and Khobar: accurate measuring and secure fitting. Book on +966 56 729 2095",
     },
     {
       slug: "house-cleaning",
@@ -279,7 +280,7 @@ export const en: Dictionary = {
       image: "/images/crew-wrapped-lift.jpg",
       seoTitle: "House and apartment cleaning in Dammam",
       seoDescription:
-        "House cleaning in Dammam after moving or before handover: apartments and villas, kitchen, bathrooms, and windows. Call 0572801871",
+        "House cleaning in Dammam after moving or before handover: apartments and villas, kitchen, bathrooms, and windows. Call +966 56 729 2095",
     },
   ],
   packingCardsHeading: "Packing services in Dammam",
@@ -315,7 +316,7 @@ export const en: Dictionary = {
       paragraphs: [
         "A move inside Dammam or to Khobar and Qatif does not have to take days. Our crew works around the clock: we dismantle furniture and fittings, load them, then install them at the new home the same day if you want.",
         "The difference between a basic move and a move with fittings is that the craftsman stays until the last screw. Lights, shelves, and fixed cabinets go back as they were — or to your new layout.",
-        "Book by call or WhatsApp on 0572801871 and pick a time that suits you, including evenings and weekends.",
+        "Book by call or WhatsApp on +966 56 729 2095 and pick a time that suits you, including evenings and weekends.",
       ],
     },
     {
@@ -327,7 +328,7 @@ export const en: Dictionary = {
       paragraphs: [
         "Many families in Dammam need to empty an apartment before handover or after buying new furniture. We buy AC units — window or split, new or used — and household furniture from wardrobes and cabinets to bedroom sets.",
         "On-site inspection, a clear price before loading, and fast payment. No need to hunt for a buyer at the market or carry the pieces yourself.",
-        "Call 0572801871 to book an inspection in Dammam, Khobar, or Qatif.",
+        "Call +966 56 729 2095 to book an inspection in Dammam, Khobar, or Qatif.",
       ],
     },
     {
@@ -339,7 +340,7 @@ export const en: Dictionary = {
       paragraphs: [
         "A move is finished when the house is livable — not when the truck is empty. That is why we offer post-move cleaning and curtain fitting on the same schedule when possible.",
         "Cleaning covers kitchen, bathrooms, floors, and windows. Curtain fitting uses accurate measures and secure rod installation.",
-        "Ask for the package with your move on 0572801871.",
+        "Ask for the package with your move on +966 56 729 2095.",
       ],
     },
   ],

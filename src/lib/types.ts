@@ -9,6 +9,8 @@ export interface HeroSlide {
   title: string;
   description: string;
   image: string;
+  /** Full designed banner — skip text/dark overlay so artwork stays readable */
+  isBanner?: boolean;
 }
 
 export interface IntroCopy {

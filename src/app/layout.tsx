@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: "نقل عفش الدمام ٢٤ ساعة | شراء مكيفات وأثاث | تنظيف منازل",
-    template: "%s | الدمام – 0572801871",
+    template: "%s | الدمام – +966 56 729 2095",
   },
   description:
     "خدمات منزلية في الدمام والخبر والظهران والقطيف ورأس تنورة: نقل منازل ٢٤ ساعة مع تركيب، شراء مكيفات وأثاث، تحميل وتنزيل، تركيب ستائر، وتنظيف منازل.",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "نقل عفش الدمام ٢٤ ساعة – 0572801871",
+    title: "نقل عفش الدمام ٢٤ ساعة – +966 56 729 2095",
     description: "نقل، شراء مكيفات وأثاث، تحميل، ستائر، وتنظيف منازل في الدمام.",
     images: ["/images/crew-van-sofa.jpg"],
   },
