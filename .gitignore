@@ -16,9 +16,15 @@
 # next.js
 /.next/
 /out/
+.open-next
 
 # production
 /build
+
+# cloudflare
+.wrangler
+.dev.vars
+cloudflare-env.d.ts
 
 # misc
 .DS_Store
@@ -39,3 +45,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
