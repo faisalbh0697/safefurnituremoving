@@ -1,7 +1,7 @@
 import type { Dictionary } from "@/lib/types";
 
 export const ar: Dictionary = {
-  siteName: "نقل الأثاث والخدمات المنزلية — الدمام",
+  siteName: "Optimal Focusest",
   siteTagline: "خدمات منزلية على مدار الساعة",
   nav: [
     { href: "/", label: "الرئيسية" },
@@ -363,7 +363,7 @@ export const ar: Dictionary = {
     { href: "/contact", label: "اتصل الآن" },
   ],
   footerCopyright:
-    "Copyright © 2026 Safe Furniture Moving, Dammam. All Rights Reserved.",
+    "Copyright © 2026 Optimal Focusest, Dammam. All Rights Reserved.",
   address: "الدمام، المملكة العربية السعودية",
   languageLabel: "AR",
 };

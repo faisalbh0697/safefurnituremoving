@@ -20,9 +20,9 @@ export function Footer() {
           <Image
             src="/images/logo.png"
             alt={t.siteName}
-            width={2005}
-            height={494}
-            className="h-12 w-auto max-w-[220px] object-contain sm:h-20 sm:max-w-none"
+            width={1200}
+            height={400}
+            className="h-14 w-auto max-w-[240px] object-contain sm:h-20 sm:max-w-[280px]"
           />
         </Link>
 

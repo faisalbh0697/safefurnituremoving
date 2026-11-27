@@ -1,7 +1,7 @@
 import type { Dictionary } from "@/lib/types";
 
 export const en: Dictionary = {
-  siteName: "Home Moving & Household Services — Dammam",
+  siteName: "Optimal Focusest",
   siteTagline: "24-hour household services",
   nav: [
     { href: "/", label: "Home" },
@@ -363,7 +363,7 @@ export const en: Dictionary = {
     { href: "/contact", label: "Call Now" },
   ],
   footerCopyright:
-    "Copyright © 2026 Safe Furniture Moving, Dammam. All Rights Reserved.",
+    "Copyright © 2026 Optimal Focusest, Dammam. All Rights Reserved.",
   address: "Dammam, Saudi Arabia",
   languageLabel: "EN",
 };

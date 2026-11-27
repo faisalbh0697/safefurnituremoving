@@ -31,10 +31,10 @@ export function Header() {
         <Link href="/" className="flex min-w-0 shrink items-center" aria-label={t.siteName}>
           <Image
             src="/images/logo.png"
-            alt="Furniture Moving — Faiez Hammoudest"
-            width={2005}
-            height={494}
-            className="h-8 w-auto max-w-[min(158px,42vw)] object-contain sm:h-14 sm:max-w-[220px]"
+            alt="Optimal Focusest"
+            width={1200}
+            height={400}
+            className="h-10 w-auto max-w-[min(210px,52vw)] object-contain sm:h-[58px] sm:max-w-[250px]"
             priority
           />
         </Link>

@@ -5,8 +5,8 @@ export function JsonLd() {
   const data = {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness",
-    name: "Safe Furniture Moving Dammam",
-    alternateName: "نقل الأثاث والخدمات المنزلية — الدمام",
+    name: "Optimal Focusest",
+    alternateName: "optimalfocusest.com",
     url: SITE.url,
     telephone: SITE.phone,
     address: {

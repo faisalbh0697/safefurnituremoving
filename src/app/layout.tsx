@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     locale: "ar_SA",
     alternateLocale: "en_US",
     url: SITE.url,
-    siteName: "Safe Furniture Moving Dammam",
+    siteName: "Optimal Focusest",
     title: "نقل عفش وخدمات منزلية — الدمام",
     description:
       "نقل منازل مع تركيب على مدار الساعة، شراء مكيفات وأثاث، تنظيف وتركيب ستائر في الدمام.",
